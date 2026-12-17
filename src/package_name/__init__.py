@@ -1,6 +1,8 @@
 """
 Initialization logic and public interface for the `test-package` package.
 
+New line
+
 Variables
 ---------
 __version__ : str, default "0.0.0+unknown"
