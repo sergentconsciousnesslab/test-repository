@@ -12,7 +12,7 @@ project (e.g., feature list, command-line examples, configuration options).
 
 TODO: Remove sections marked OPTIONAL if they do not apply to the project.
 -->
-# {{ repo_name }}
+# Test repository
 
 [![Conda](https://img.shields.io/badge/conda-{{ channel_name }}--channel-blue)](docs/guide/installation.md)
 ![Maintenance](https://img.shields.io/maintenance/yes/2026)
