@@ -1,5 +1,5 @@
 """
-Initialization logic and public interface for the `{{ package_name }}` package.
+Initialization logic and public interface for the `test-package` package.
 
 Variables
 ---------
